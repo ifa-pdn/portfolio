@@ -1,0 +1,20 @@
+# 公開しないファイル
+note.txt
+teams.txt
+
+# OSのゴミファイル
+.DS_Store
+
+# ローカル開発設定
+.vscode/
+
+# 環境変数ファイル（共有用のサンプルは除く）
+.env
+.env.*
+!.env.example
+
+# ログ・一時ファイル
+*.log
+*.tmp
+*.bak
+*~

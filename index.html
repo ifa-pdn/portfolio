@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<meta name="description" content="イワン ファウザンのWeb制作・フロントエンド開発ポートフォリオ" />
+	<title>イワン ファウザン — Web制作・フロントエンド開発</title>
+	<script>try { document.documentElement.dataset.theme = localStorage.getItem("portfolio-theme") || "light"; } catch { }</script>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link
+		href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Noto+Sans+JP:wght@400;500;600;700&amp;display=swap"
+		rel="stylesheet" />
+	<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+	<nav class="top-nav" aria-label="表示設定" data-i18n-attr="aria-label:navigationLabel">
+		<button class="theme-toggle" type="button" aria-label="ダークモードに切り替え" aria-pressed="false">
+			<svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true">
+				<circle cx="12" cy="12" r="4" />
+				<path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
+			</svg>
+			<svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true">
+				<path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z" />
+			</svg>
+		</button>
+		<div class="language-menu">
+			<button class="language-toggle" type="button" aria-label="言語を選択" aria-expanded="false"
+				aria-controls="languageOptions" data-i18n-attr="aria-label:languageLabel">
+				<svg viewBox="0 0 24 24" aria-hidden="true">
+					<circle cx="12" cy="12" r="8" />
+					<path d="M4 12h16M12 4c2.1 2.2 3.2 4.9 3.2 8S14.1 17.8 12 20c-2.1-2.2-3.2-4.9-3.2-8S9.9 6.2 12 4" />
+				</svg>
+			</button>
+			<div class="language-options" id="languageOptions" role="group" aria-label="言語を選択"
+				data-i18n-attr="aria-label:languageLabel" hidden>
+				<button type="button" data-language="ja">日本語</button>
+				<button type="button" data-language="id">ID</button>
+				<button type="button" data-language="en">EN</button>
+			</div>
+		</div>
+	</nav>
+	<main class="site-shell">
+		<section class="hero" id="home" aria-label="自己紹介" data-i18n-attr="aria-label:aboutLabel">
+			<div class="portrait-slot"><img src="assets/profile/hero-portrait.jpg" width="132" height="132"
+					alt="イワン ファウザンのプロフィール写真" data-i18n-attr="alt:profilePhotoAlt" /></div>
+			<p class="hero-name" data-i18n="profileName">イワン ファウザン</p>
+			<h1 class="hero-statement" lang="en">I design and build websites</h1>
+			<div class="hero-followup is-awaiting" aria-hidden="true" inert>
+				<p class="hero-tagline" data-i18n="heroTagline">
+					2019年からIT・Web開発分野の職業訓練に携わり、デザインと実装の両面から、使いやすいWebサイトやWebアプリケーションづくりに取り組んでいます。</p>
+				<div class="hero-links" id="contact">
+					<a href="mailto:iwanzz.blog@gmail.com">Email ↗</a>
+					<a href="https://github.com/ifa-pdn" target="_blank" rel="noopener">GitHub ↗</a>
+					<a id="resumeLink" href="assets/cv/CV-Iwan-JP.pdf" target="_blank" rel="noopener"><span
+							data-i18n="resumeLabel">履歴書を見る</span> ↗</a>
+				</div>
+			</div>
+		</section>
+		<section class="projects-section" id="project" aria-labelledby="projectsTitle">
+			<h2 id="projectsTitle" data-i18n="projectsTitle">制作実績</h2>
+			<div class="project-layout">
+				<nav class="project-index" id="projectIndex" aria-label="プロジェクト" data-i18n-attr="aria-label:projectsLabel">
+				</nav>
+				<div class="project-feed" id="projectsGrid"></div>
+			</div>
+			<a href="#home" class="back-to-top" data-i18n="backToTop">ページ上部へ ↑</a>
+		</section>
+	</main>
+	<script src="data.js"></script>
+	<script src="script.js"></script>
+</body>
+
+</html>
